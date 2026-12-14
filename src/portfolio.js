@@ -26,7 +26,7 @@ const greeting = {
     "A passionate, faith-driven technologist 🚀 building practical, impactful solutions across AI, Web, IoT, and Blockchain Technology. I love turning ideas into working systems, leading teams, and mentoring the next generation of developers."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/1kUwu6HasMfrlegi94bkZuf-wWA3jfRDN/view?usp=sharing", // Set to empty to hide the button
+    "https://drive.google.com/file/d/1JypBFM7w87urgtfmsDbkH7zF83s9xHbN/view?usp=sharing", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
